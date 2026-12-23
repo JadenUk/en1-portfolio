@@ -10,21 +10,36 @@
 
     <header class="header">
         <nav class="navbar">
-            <a href="./index.html">Home</a>
-            <a href="./portfolio3.html">Portfolio</a>
+            <a class="nav-featured" href="./index.html">Featured</a>
+            <details class="nav-dropdown">
+                <summary>EN1 Simple Robotics Class</summary>
+                <div class="nav-dropdown-menu">
+                    <a href="./projects.html">Projects and activities 1-3</a>
+                    <a href="./portfolio2.html">Activity 4 and projects 4-8</a>
+                    <a href="./portfolio3.html">Projects 9-15</a>
+                </div>
+            </details>
         </nav>
     </header>
 
     <main class="proj-container">
         <h1 class="proj-header">Project Portfolio</h1>
         <div class="proj-img-container">
-            <img src="./images/header.jpg" alt="Placeholder image for Project 13: 1D Color Search">
+            <img src="./images/Colorsearch1.jpg" alt="Color Search project with the green goal brick">
         </div>
 
         <h2 class="proj-header">Project 13: 1D Color Search (RL)</h2>
 
         <div class="proj-desc">
-            <p>Reinforcement learning to detect color.</p>
+            <p>I learned how a machine can use reinforcement learning to find the green goal brick. It tried random moves and assigned values to them, gradually learning which moves led it closer to the goal.</p>
+        </div>
+
+        <div class="proj-gallery">
+            <img src="./images/colorsearch2.jpg" alt="Another view of the Color Search project">
+        </div>
+
+        <div class="proj-video-container">
+            <iframe src="https://www.youtube.com/embed/fSsXr1zDiYU" title="1D Color Search reinforcement learning demonstration" allowfullscreen></iframe>
         </div>
     </main>
 

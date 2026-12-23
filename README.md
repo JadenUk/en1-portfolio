@@ -194,8 +194,11 @@ instructor, or a recruiter.
 ## How the site is organized
 
 ```
-index.html          Home page — intro + a grid of cards, one per activity/project
-index.css           Styles just for the home page
+index.html          Featured landing page — About Me + current featured project
+projects.html       Class introduction + first page of activities/projects
+portfolio2.html     Second page of activities/projects
+portfolio3.html     Third page of activities/projects
+index.css           Styles for the landing page and activity/project lists
 project.css         Shared styles for every activity/project detail page
 theme.css           Colors/fonts used by both stylesheets, in one place
 template.html       Starting point for a new activity or project page
@@ -204,10 +207,12 @@ projectNN.html      One project's page (e.g. project01.html)
 images/             All images, named to match their page (e.g. project04.png)
 ```
 
-Each activity/project gets **one card** on the home page (image, title,
-one-line description) that links to **one detail page** with the fuller
-write-up: a hero image, a description, and optionally a photo gallery,
-an embedded video, or a code sample.
+The home page introduces Jaden and shows the featured project. The
+**EN1 Simple Robotics Class** navigation menu links to the paginated
+activity/project lists. Each activity or project gets **one card** (image,
+title, one-line description) linking to **one detail page** with the fuller
+write-up: a hero image, a description, and optionally a photo gallery, an
+embedded video, or a code sample.
 
 ## Adding a new activity or project
 
@@ -219,7 +224,8 @@ The easiest way is to ask your AI assistant. Something like:
 
 Under the hood, that means: copy `template.html` to `project04.html`, fill
 in the image/title/description, delete whichever optional blocks (gallery,
-video, code) don't apply, and add a matching card to `index.html`. See
+video, code) don't apply, and add a matching card to the appropriate
+activity/project list page. See
 [AGENTS.md](./AGENTS.md) for the exact recipe your assistant should follow —
 worth skimming yourself too, so you can do it by hand if you ever need to.
 

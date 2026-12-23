@@ -104,8 +104,11 @@ what is happening.
 ## File map
 
 ```text
-index.html          Home page: intro + grid of cards linking to every page
-index.css           Styles for index.html only
+index.html          Featured landing page: About Me + featured project
+projects.html       Class introduction + first page of activity/project cards
+portfolio2.html     Second page of activity/project cards
+portfolio3.html     Third page of activity/project cards
+index.css           Styles for the featured page and activity/project lists
 project.css         Shared styles for every activity/project detail page
 theme.css           Shared color/font variables, imported by both CSS files
 template.html       Copy this to start a new activity or project page
@@ -164,11 +167,12 @@ When the student asks to add a new activity or project:
    Delete unused blocks instead of leaving empty sections or fake/example
    content.
 
-6. Open `index.html`.
+6. Open the activity/project listing page that matches the work's place in the
+   existing sequence (`projects.html`, `portfolio2.html`, or `portfolio3.html`).
 
-   Add one new `<article class="project-card">` inside
+   Add one new `<article class="project-card">` inside its
    `<section class="portfolio">`, following the exact pattern of the existing
-   cards.
+   cards. Keep the Featured landing page focused on its featured project.
 
    Include:
 
@@ -183,13 +187,13 @@ When the student asks to add a new activity or project:
 
    - the new page opens
    - its hero image loads
-   - the home-page card displays correctly
+   - the card displays on the correct listing page
    - the card links to the correct page
-   - navigation back to the portfolio works
+   - the Featured link and EN1 Simple Robotics Class menu work
    - stylesheets and other relative paths work
 
 For a normal new activity/project request, modify only what is necessary:
-typically the new page, `index.html`, and any new image files.
+typically the new page, its appropriate listing page, and any new image files.
 
 Do not modify unrelated existing project/activity pages.
 
@@ -283,8 +287,8 @@ an appropriate iframe title.
 
 ## Social links
 
-`index.html` contains a `.socials` box in the home section for links such as
-LinkedIn and GitHub.
+`index.html` contains a `.socials` box in the About Me section for links such
+as LinkedIn and GitHub.
 
 Icons are inline SVGs using:
 
@@ -510,7 +514,7 @@ For any portfolio change, perform the relevant checks below.
 - Correct `activityNN.html` or `projectNN.html` naming
 - Two-digit numbering
 - Existing activities/projects were not renumbered
-- New card appears in the appropriate place on `index.html`
+- New card appears in the appropriate activity/project listing page
 - Only necessary files were modified
 
 ### Links and media
@@ -553,8 +557,9 @@ ask for them.
 The desired interaction is generally:
 
 > I added Project 04 using the existing project template, added its card to
-> the home page, and connected the provided hero image. I changed
-> `project04.html` and `index.html`. Check the Portfolio Preview to make sure
-> the image crop and project description look the way you want.
+> the project list, and connected the provided hero image. I changed
+> `project04.html` and the appropriate listing page. Check the Portfolio
+> Preview to make sure the image crop and project description look the way you
+> want.
 
 rather than a detailed lesson about the HTML and CSS used to accomplish it.

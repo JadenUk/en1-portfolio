@@ -4,7 +4,7 @@
     <title>Jaden Uk - Portfolio, Page 3</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <meta name="description" content="Engineering portfolio projects 9 through 14.">
+    <meta name="description" content="Engineering portfolio projects 9 through 15.">
     <link rel="stylesheet" href="./index.css">
 </head>
 <body>
@@ -12,13 +12,24 @@
     <header class="header">
         <a class="name" href="./index.html">Jaden Uk</a>
         <nav class="navbar">
-            <a href="./index.html">Home</a>
-            <a href="./index.html#portfolio">Projects</a>
+            <a class="nav-featured" href="./index.html">Featured</a>
+            <details class="nav-dropdown">
+                <summary>EN1 Simple Robotics Class</summary>
+                <div class="nav-dropdown-menu">
+                    <a href="./projects.html">Projects and activities 1-3</a>
+                    <a href="./portfolio2.html">Activity 4 and projects 4-8</a>
+                    <a href="./portfolio3.html" aria-current="page">Projects 9-15</a>
+                </div>
+            </details>
         </nav>
     </header>
 
     <main>
-        <section class="portfolio" id="portfolio" aria-label="Portfolio projects 9 through 14">
+        <section class="portfolio-intro" aria-labelledby="portfolio-heading">
+            <p class="course-label">EN1 Simple Robotics Class</p>
+            <h1 id="portfolio-heading">Projects and activities</h1>
+        </section>
+        <section class="portfolio" id="portfolio" aria-label="Portfolio projects 9 through 15">
             <article class="project-card">
                 <a href="./project09.html" class="project-link">
                     <h2 class="project-title">Project 09: Robotic Arm</h2>
@@ -55,7 +66,7 @@
                 <a href="./project13.html" class="project-link">
                     <h2 class="project-title">Project 13: 1D Color Search (RL)</h2>
                     <p class="project-desc">Reinforcement learning to detect color.</p>
-                    <img src="./images/header.jpg" class="project-img" alt="Placeholder image for Project 13: 1D Color Search">
+                    <img src="./images/Colorsearch1.jpg" class="project-img" alt="Color Search project with the green goal brick">
                 </a>
             </article>
 
@@ -64,6 +75,14 @@
                     <h2 class="project-title"># Project 14: Smart Walkers (RL)</h2>
                     <p class="project-desc">Reinforcement learning to walk.</p>
                     <img src="./images/Smartwalker.jpg" class="project-img" alt="Smart Walker robot">
+                </a>
+            </article>
+
+            <article class="project-card">
+                <a href="./project15.html" class="project-link">
+                    <h2 class="project-title">Project EN1 Final: Feed The Shark</h2>
+                    <p class="project-desc">A shark-shaped robot game designed for young children.</p>
+                    <img src="./images/sharkfinalmain.png" class="project-img" alt="Final Feed The Shark project design">
                 </a>
             </article>
 
